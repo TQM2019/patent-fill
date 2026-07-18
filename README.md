@@ -226,7 +226,3 @@ A: 只需在模板中添加新的 `{{字段名}}` 占位符，然后在填充数
 ## License
 
 MIT License - 详见 [LICENSE](LICENSE)
-
-## 相关项目
-
-- [handsomestWei/patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) - 完整的专利交底书生成 skill
