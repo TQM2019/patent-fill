@@ -429,4 +429,4 @@ iconv -f GBK -t UTF-8 my_file.md > my_file_utf8.md
 ## 获取帮助
 
 - 查看 [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) 了解模板编写
-- 提交 [Issue](https://github.com/TQM2019/patent-fill/issues)
+- 提交 [Issue](https://github.com/TQM2019/patent-fill-skill/issues)

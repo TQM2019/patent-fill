@@ -1,4 +1,4 @@
-# Patent Fill - 专利材料自动填充工具
+# Patent Fill Skill - 专利材料自动填充工具
 
 > 从已有材料中提取技术方案，自动填充到专利模板中，生成可交付的技术交底书。
 
@@ -23,8 +23,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/TQM2019/patent-fill.git
-cd patent-fill
+git clone https://github.com/TQM2019/patent-fill-skill.git
+cd patent-fill-skill
 
 # 安装依赖
 pip install -r requirements.txt
@@ -57,7 +57,7 @@ python3 scripts/render_docx.py -i output.md -o output.docx
 ## 项目结构
 
 ```
-patent-fill/
+patent-fill-skill/
 ├── SKILL.md                    # MiMoCode skill 入口
 ├── README.md                   # 本文件
 ├── INSTALL.md                  # 详细安装指南
@@ -191,7 +191,7 @@ python3 scripts/cnipa_search.py -q "基于深度学习的图像识别方法" -o 
 本项目可作为 MiMoCode skill 使用：
 
 ```
-/patent-fill [材料路径] [模板路径] [输出路径]
+/patent-fill-skill [材料路径] [模板路径] [输出路径]
 ```
 
 ## 常见问题

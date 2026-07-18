@@ -12,10 +12,10 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/TQM2019/patent-fill.git
+git clone https://github.com/TQM2019/patent-fill-skill.git
 
 # 进入目录
-cd patent-fill
+cd patent-fill-skill
 
 # 安装依赖
 pip install -r requirements.txt
@@ -28,20 +28,20 @@ pip install -r requirements.txt
 mkdir -p ~/.mimocode/skills
 
 # 克隆到 skills 目录
-git clone https://github.com/TQM2019/patent-fill.git ~/.mimocode/skills/patent-fill
+git clone https://github.com/TQM2019/patent-fill-skill.git ~/.mimocode/skills/patent-fill-skill
 
 # 安装依赖
-pip install -r ~/.mimocode/skills/patent-fill/requirements.txt
+pip install -r ~/.mimocode/skills/patent-fill-skill/requirements.txt
 ```
 
 ### 方式三：下载 ZIP
 
-1. 访问 https://github.com/TQM2019/patent-fill
+1. 访问 https://github.com/TQM2019/patent-fill-skill
 2. 点击 "Code" → "Download ZIP"
 3. 解压到任意目录
 4. 安装依赖：
    ```bash
-   cd patent-fill
+   cd patent-fill-skill
    pip install -r requirements.txt
    ```
 
@@ -129,7 +129,7 @@ pip install pdfplumber
 
 ```bash
 # 删除项目目录
-rm -rf patent-fill
+rm -rf patent-fill-skill
 
 # 卸载依赖
 pip uninstall python-docx pdfplumber

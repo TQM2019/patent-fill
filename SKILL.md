@@ -1,5 +1,5 @@
 ---
-name: patent-fill
+name: patent-fill-skill
 description: "专利材料自动填充模板生成交底书：读取 Word/PDF/Markdown/代码材料，解析自定义模板占位符，提取技术方案自动填充，保留国知局查新与规避创新提示，输出 Markdown + Word 到桌面或指定路径。| Patent template auto-fill from materials with prior-art search."
 version: "1.0.0"
 user-invocable: true
@@ -14,7 +14,7 @@ allowed-tools: Read, Write, Edit, Grep, Glob, WebSearch, Bash
 ## 触发条件
 
 - 用户提及：专利填充、专利模板、交底书生成、专利材料整理
-- 斜杠指令：`/patent-fill`、`/专利填充`
+- 斜杠指令：`/patent-fill-skill`、`/专利填充`
 - 提供材料路径和模板路径时
 
 ## 流程概览
